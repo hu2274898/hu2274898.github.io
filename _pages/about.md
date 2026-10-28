@@ -21,6 +21,8 @@ Hi, I am a final-year undergraduate student at [the School of Biological Science
 
 You can find my [CV](https://github.com/hu2274898/hu2274898.github.io/blob/main/images/CV_(XiaotianHu).pdf) or [CV_Chinese](https://github.com/hu2274898/hu2274898.github.io/blob/main/images/CV_Chinese.pdf) (latest) here.
 
+I am excited to be joining **Alibaba DAMO Academy** as a Research Intern and look forward to a rewarding and enjoyable research experience!
+
 ‼️‼️ **I am actively seeking research collaborations and internship opportunities in LLMs, AI agents, VLMs and other related areas, please feel free to contact me.** [WeChat](https://github.com/hu2274898/hu2274898.github.io/blob/main/images/WeChat.jpg) or [Email](mailto:hu2274898@gmail.com)
 
 
