@@ -28,20 +28,25 @@ I am excited to be joining **Alibaba DAMO Academy** as a Research Intern and loo
 
 
 # 🔥 News
-- *Sep. 24, 2026*: 🎉🎉 One paper accept by [BIBM 2026](https://www3.cs.stonybrook.edu/~bibm2026/)
+- *Dec. 11, 2026*: 🎉🎉 One paper is accepted by [Medical Image Analysis](https://www.sciencedirect.com/journal/medical-image-analysis)
+- *Sep. 24, 2026*: 🎉🎉 One paper is accepted by [BIBM 2026](https://www3.cs.stonybrook.edu/~bibm2026/)
 - *Sep. 02, 2026*: 💯💯 Receive an official offer from <span style="color:#C00000;">**Tsinghua University**</span>. I plan to pursue a master's degree in the EE program.
-- *Aug. 08, 2026*: 🎉🎉 One paper accept by [BMVC 2026](https://bmvc2026.bmva.org/)
-- *Aug. 01, 2026*: 🎉🎉 One paper accept by [PIPPI 2026](https://pippiworkshop.github.io/)
+- *Aug. 08, 2026*: 🎉🎉 One paper is accepted by [BMVC 2026](https://bmvc2026.bmva.org/)
+- *Aug. 01, 2026*: 🎉🎉 One paper is accepted by [PIPPI 2026](https://pippiworkshop.github.io/)
 - *May. 27, 2026*: 💯💯 Receive an offer from <span style="color:#C00000;">**MMLab@CUHK**</span>, one of my dream labs. I am truly grateful.
-- *May. 08, 2026*: 🎉🎉 Two paper early accept by [MICCAI 2026](https://conferences.miccai.org/2026/en/)
-- *Mar. 15, 2026*: 🎉🎉 One paper accept by [ISBI 2026](https://biomedicalimaging.org/2026/)
-- *Feb. 13, 2026*: 🎉🎉 Three abstracts accepted by [OHBM 2026](https://www.humanbrainmapping.org/)
-- *Feb. 04, 2026*: 🎉🎉 Abstract accepted by [ISMRM 2026](https://www.ismrm.org/26m/) as **Oral Presentation**!
-- *Jan. 27, 2026*: 🎉🎉 Abstract accepted by [ISMRM 2026 Workshop on Unlocking the Potential of Prenatal MRI](https://echo.ismrm.org/program/PRENATAL2026) as **Oral Presentation**!
+- *May. 08, 2026*: 🎉🎉 Two papers are early accepted by [MICCAI 2026](https://conferences.miccai.org/2026/en/)
+- *Mar. 15, 2026*: 🎉🎉 One paper is accepted by [ISBI 2026](https://biomedicalimaging.org/2026/)
+- *Feb. 13, 2026*: 🎉🎉 Three abstracts are accepted by [OHBM 2026](https://www.humanbrainmapping.org/)
+- *Feb. 04, 2026*: 🎉🎉 One Abstract is accepted by [ISMRM 2026](https://www.ismrm.org/26m/) as **Oral Presentation**!
+- *Jan. 27, 2026*: 🎉🎉 One Abstract is accepted by [ISMRM 2026 Workshop on Unlocking the Potential of Prenatal MRI](https://echo.ismrm.org/program/PRENATAL2026) as **Oral Presentation**!
 
 # 📝 Publications
 
 ## Conference Papers
+- FetUSAgents: Towards Reliable Fetal Ultrasound Interpretation with Multi-Agent Collaboration  
+  <span style="color:#C00000;"><strong>X. Hu</strong></span>#, M. Liu#, J. Huang#, K. Anmahapong, Y. Chen, Y. Huang, X. Bai, Z. Li, H. Yang, Y. Hao, H. Xu, Y. Jiang, T. Tian, Y. Liao, H. Qu*, and Q. Tian*  
+  Medical Image Analysis (**MedIA**). [[Paper]](https://arxiv.org/abs/2605.25357) [[code]](https://github.com/hu2274898/FetUSAgents)
+  
 - FetalAgents: A Multi-Agent System for Fetal Ultrasound Image and Video Analysis  
   <span style="color:#C00000;">**X. Hu**</span>#, J. Huang#, M. Liu#, K. Anmahapong, Y. Chen, Y. Luo, Y. Huang, X. Bai, Z. Li, Y. Liao, H. Qu, and Q. Tian*  
   International Conference on Medical Image Computing and Computer Assisted Intervention (**MICCAI**), Early Aceept (Top 9%) [[Paper]](https://arxiv.org/pdf/2603.09733) [[code]](https://github.com/hu2274898/FetalAgents)
@@ -87,10 +92,6 @@ I am excited to be joining **Alibaba DAMO Academy** as a Research Intern and loo
   IEEE International Symposium on Biomedical Imaging (**ISBI**), 2026 (Challenge Paper)
 
 ## Under Review
-
-- FetUSAgents: Towards Reliable Fetal Ultrasound Interpretation with Multi-Agent Collaboration  
-  <span style="color:#C00000;"><strong>X. Hu</strong></span>#, M. Liu#, J. Huang#, K. Anmahapong, Y. Chen, Y. Huang, X. Bai, Z. Li, H. Yang, Y. Hao, H. Xu, Y. Jiang, T. Tian, Y. Liao, H. Qu*, and Q. Tian*  
-  Medical Image Analysis (**MedIA**), Under Review. [[Paper]](https://arxiv.org/abs/2605.25357) [[code]](https://github.com/hu2274898/FetUSAgents)
 
 - INFANiTE: Implicit Neural Representation for High-Resolution Fetal Brain Spatio-Temporal Atlas Learning from Clinical Thick-Slice MRI  
   <span style="color:#C00000;">**X. Hu**</span>, M. Liu#, H. Yang#, J. Zhu, Y. Li, Y. Chen, H. Li, Z. Li, Y. Hao, Z. Li, Y. Zhang, G. Ning, Y. Liao, H. Qu, and Q. Tian*  
