@@ -19,7 +19,7 @@ redirect_from:
 # 🐰 About Me
 Hi, I am a final-year undergraduate student at [the School of Biological Science and Medical Engineering](https://bme.buaa.edu.cn/), [Beihang University](https://www.buaa.edu.cn/), and I will pursue an M.Eng. in Electronic Information at [Tsinghua University](https://www.tsinghua.edu.cn/).
 
-You can find my [CV](https://github.com/hu2274898/hu2274898.github.io/blob/main/images/CV_(XiaotianHu).pdf) or [CV_Chinese](https://github.com/hu2274898/hu2274898.github.io/blob/main/images/CV_Chinese.pdf) (latest) here.
+<a href="{{ '/images/CV_%28XiaotianHu%29.pdf' | relative_url }}" hreflang="en">English CV (PDF)</a> · <a href="{{ '/images/CV_Chinese.pdf' | relative_url }}" hreflang="zh" lang="zh">中文简历（PDF）</a>
 
 I am excited to be joining **Alibaba DAMO Academy** as a Research Intern and look forward to a rewarding and enjoyable research experience!
 
