@@ -21,7 +21,7 @@ Hi, I am a final-year undergraduate student at [the School of Biological Science
 
 <a href="{{ '/images/CV_%28XiaotianHu%29.pdf' | relative_url }}" hreflang="en">English CV (PDF)</a> · <a href="{{ '/images/CV_Chinese.pdf' | relative_url }}" hreflang="zh" lang="zh">中文简历（PDF）</a>
 
-I am excited to be joining **Alibaba DAMO Academy** as a Research Intern and look forward to a rewarding and enjoyable research experience!
+I am excited to join **Alibaba DAMO Academy** as a Research Intern and look forward to a rewarding and enjoyable research experience!
 
 ‼️‼️ **I am actively seeking research collaborations and internship opportunities in LLMs, AI agents, VLMs and other related areas, please feel free to contact me.** [WeChat](https://github.com/hu2274898/hu2274898.github.io/blob/main/images/WeChat.jpg) or [Email](mailto:hu2274898@gmail.com)
 
@@ -29,7 +29,7 @@ I am excited to be joining **Alibaba DAMO Academy** as a Research Intern and loo
 
 # 🔥 News
 - *Dec., 2026*: 🎉🎉 One paper is accepted by [Medical Image Analysis](https://www.sciencedirect.com/journal/medical-image-analysis)
-- *Dec., 2026*: 🎉🎉 Started an internship at [Alibaba DAMO Academy](https://damo.alibaba.com/?language=en)
+- *Dec., 2026*: 🎉🎉 Started an internship at <span style="color:#C00000;">**Alibaba Damo Academy**</span>
 - *Sep., 2026*: 🎉🎉 One paper is accepted by [BIBM 2026](https://www3.cs.stonybrook.edu/~bibm2026/)
 - *Sep., 2026*: 💯💯 Receive an official offer from <span style="color:#C00000;">**Tsinghua University**</span>. I plan to pursue a master's degree in the EE program.
 - *Aug., 2026*: 🎉🎉 One paper is accepted by [BMVC 2026](https://bmvc2026.bmva.org/)
