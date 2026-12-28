@@ -8,7 +8,7 @@
 # Site Settings
 title                    : "Xiaotian's Academic Homepage"
 description              : "Undergraduate at Beihang University and research assistant at Tsinghua University "
-repository               : "hu2274898/hu2274898.github.io"
+repository               : "RayeRen/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -27,7 +27,7 @@ author:
   location         : "Beijing, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=ZUa83KUAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID&user=ZUa83KUAAAAJ"
   email            : "hu2274898@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
